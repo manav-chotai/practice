@@ -1,8 +1,0 @@
-:root {
-  --bg: #0b0b0b;
-  --ivory: #f8f5f0;
-  --gold: #b48958;
-}
-html,body,#root { height: 100%; }
-body { margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--ivory); -webkit-font-smoothing:antialiased; }
-a { color: inherit; }
